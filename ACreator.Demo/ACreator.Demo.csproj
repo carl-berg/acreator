@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+		<OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DotNetThoughts.Results" Version="1.5.18" />
+    <PackageReference Include="DotNetThoughts.Results.Parsing" Version="1.5.14" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\ACreator\ACreator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+</Project>

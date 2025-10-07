@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ACreator.Demo/ACreator.Demo.csproj" />
+  <Project Path="ACreator.Tests/ACreator.Tests.csproj" />
+  <Project Path="ACreator/ACreator.csproj" />
+</Solution>
